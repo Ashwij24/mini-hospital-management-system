@@ -21,7 +21,7 @@
         <td>{{ slot.date }}</td>
         <td>{{ slot.start_time }} - {{ slot.end_time }}</td>
         <td>
-            <a href="/book/{{ slot.id }}/">Book</a>
+            <a href="{% url 'book_slot' slot.id %}">Book</a>
         </td>
     </tr>
     {% empty %}
